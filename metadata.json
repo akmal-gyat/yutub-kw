@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Clone",
+  "description": "A YouTube-like web application featuring video uploading, commenting, like/dislike, channels, search, and native dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
